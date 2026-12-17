@@ -49,7 +49,7 @@ AI_LOGS = [
     "AUTOPILOT: Maintaining persistence via scheduled cron job and WMI backdoor.",
 ]
 
-class CineHackApp:
+class AetherApp:
     def __init__(self, target_name="HRS_GROUP_SECURE_VAULT"):
         self.target_name = target_name
         self.exploit_history = []
@@ -84,7 +84,7 @@ class CineHackApp:
         layout = self.make_layout()
 
         # Header
-        header_text = Text(f" [CINEHACK v4.7] :: TARGET: {self.target_name} :: MODE: MOVIE_PRODUCTION_RENDER ", style="bold black on green", justify="center")
+        header_text = Text(f" [AETHER v1.0] :: TARGET: {self.target_name} :: MODE: MOVIE_PRODUCTION_RENDER ", style="bold black on green", justify="center")
         layout["header"].update(Panel(Align.center(header_text), border_style="green"))
 
         # Exploit Stream Panel
@@ -116,7 +116,7 @@ class CineHackApp:
         self.ai_history.append(random.choice(AI_LOGS))
 
 async def main():
-    app = CineHackApp(target_name=sys.argv[1] if len(sys.argv) > 1 else "HRS_GROUP_SECURE_VAULT")
+    app = AetherApp(target_name=sys.argv[1] if len(sys.argv) > 1 else "HRS_GROUP_SECURE_VAULT")
     
     # Initialize some lines
     for _ in range(5):
@@ -135,5 +135,5 @@ if __name__ == "__main__":
     try:
         asyncio.run(main())
     except KeyboardInterrupt:
-        print("\n[!] CineHack session terminated.")
+        print("\n[!] Aether session terminated.")
 
