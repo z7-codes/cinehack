@@ -1,17 +1,17 @@
-# CineHack ⚡🌐
+# CineHack 🎬💻
 
-**Ultra-Realistic Cinematic Hacker Terminal & Intelligence Interface for Movies, Series, and Demonstrations.**
+**Ultra-Realistic Professional Hollywood Hacker Terminal for Movies, Series, and CTF Demos.**
 
-`CineHack` is an elite, high-end cinematic terminal designed specifically for filmmakers, content creators, and security demonstrations who need authentic, high-speed, Hollywood-style hacking visuals on screen without executing real malicious payloads.
+`CineHack` is designed specifically for filmmakers, actors, and security demonstrations who need authentic, high-speed, Hollywood-style hacking visuals on screen without running real malicious payloads.
 
 ---
 
 ## Features
 
-- **Multi-Pane Live Dashboard**: 4 synchronized terminal streams running simultaneously (Exploit execution, live hex packet dumps, hash cracking/decryption, and autonomous AI C2 agent logs).
-- **Hollywood Realism**: Streams actual CVE exploits (`CVE-2024-38816`), kernel memory addresses (`0x7fff5fbff800`), TLS handshakes, and bcrypt/AES decryption routines.
-- **Cross-Platform**: Built in Python using the `rich` library. Runs seamlessly on Linux, macOS, and Windows terminals.
-- **Customizable Target Banners**: Easily pass custom target names for different movie scenes or corporate setups.
+- **Multi-Theme Support**: Switch between **Matrix Green**, **Amber CRT**, and **Red Alert** color profiles instantly.
+- **Hollywood Realism**: Streams actual CVE exploits (`CVE-2024-38816`), kernel memory addresses (`0x00007FFF5FBFF800`), TLS handshakes, geo-traces, and bcrypt/AES decryption routines.
+- **Cross-Platform**: Pure Python script with zero complex UI dependencies. Runs seamlessly on Linux, macOS, and Windows terminals.
+- **Customizable Target Banners**: Pass custom target names for different movie scenes or corporate setups (e.g., `HRS_GROUP_SECURE_VAULT`).
 
 ---
 
@@ -23,15 +23,11 @@
    cd cinehack
    ```
 
-2. Install dependencies:
+2. Run the cinematic terminal with your target and theme:
    ```bash
-   pip install -r requirements.txt
+   python3 cinehack.py "HRS_GROUP_SECURE_VAULT" matrix
    ```
-
-3. Run the cinematic terminal:
-   ```bash
-   python3 cinehack.py "HRS_GROUP_SECURE_VAULT"
-   ```
+   *(Themes available: `matrix`, `amber`, `red`)*
 
 ---
 
