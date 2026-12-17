@@ -1,8 +1,8 @@
-# Aether ⚡🌐
+# CineHack ⚡🌐
 
 **Ultra-Realistic Cinematic Hacker Terminal & Intelligence Interface for Movies, Series, and Demonstrations.**
 
-`Aether` is an elite, high-end cinematic terminal designed specifically for filmmakers, content creators, and security demonstrations who need authentic, high-speed, Hollywood-style hacking visuals on screen without executing real malicious payloads.
+`CineHack` is an elite, high-end cinematic terminal designed specifically for filmmakers, content creators, and security demonstrations who need authentic, high-speed, Hollywood-style hacking visuals on screen without executing real malicious payloads.
 
 ---
 
@@ -19,8 +19,8 @@
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/z7-codes/aether.git
-   cd aether
+   git clone https://github.com/z7-codes/cinehack.git
+   cd cinehack
    ```
 
 2. Install dependencies:
@@ -30,7 +30,7 @@
 
 3. Run the cinematic terminal:
    ```bash
-   python3 aether.py "HRS_GROUP_SECURE_VAULT"
+   python3 cinehack.py "HRS_GROUP_SECURE_VAULT"
    ```
 
 ---

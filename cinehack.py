@@ -49,7 +49,7 @@ AI_LOGS = [
     "AUTOPILOT: Maintaining persistence via scheduled cron job and WMI backdoor.",
 ]
 
-class AetherApp:
+class CineHackApp:
     def __init__(self, target_name="HRS_GROUP_SECURE_VAULT"):
         self.target_name = target_name
         self.exploit_history = []
@@ -116,7 +116,7 @@ class AetherApp:
         self.ai_history.append(random.choice(AI_LOGS))
 
 async def main():
-    app = AetherApp(target_name=sys.argv[1] if len(sys.argv) > 1 else "HRS_GROUP_SECURE_VAULT")
+    app = CineHackApp(target_name=sys.argv[1] if len(sys.argv) > 1 else "HRS_GROUP_SECURE_VAULT")
     
     # Initialize some lines
     for _ in range(5):
@@ -135,5 +135,5 @@ if __name__ == "__main__":
     try:
         asyncio.run(main())
     except KeyboardInterrupt:
-        print("\n[!] Aether session terminated.")
+        print("\n[!] CineHack session terminated.")
 
