@@ -1,36 +1,34 @@
 # CineHack 🎬💻
 
-**Ultra-Realistic Professional Hollywood Hacker Terminal for Movies, Series, and CTF Demos.**
+**Ultra-Realistic Professional Hollywood Hacker Terminal Orchestrator.**
 
-`CineHack` is designed specifically for filmmakers, actors, and security demonstrations who need authentic, high-speed, Hollywood-style hacking visuals on screen without running real malicious payloads.
+Inspired by [dustinkirkland/hollywood](https://github.com/dustinkirkland/hollywood), `CineHack` uses `tmux` and real Linux system diagnostic utilities (`cmatrix`, `htop`, `atop`, `hexdump`, `apg`, `pv`, `tree`, `journalctl`) to fill your terminal with genuine Hollywood techno-melodrama splits, graphs, matrix rain, and packet dumps.
 
 ---
 
 ## Features
 
-- **Multi-Theme Support**: Switch between **Matrix Green**, **Amber CRT**, and **Red Alert** color profiles instantly.
-- **Hollywood Realism**: Streams actual CVE exploits (`CVE-2024-38816`), kernel memory addresses (`0x00007FFF5FBFF800`), TLS handshakes, geo-traces, and bcrypt/AES decryption routines.
-- **Cross-Platform**: Pure Python script with zero complex UI dependencies. Runs seamlessly on Linux, macOS, and Windows terminals.
-- **Customizable Target Banners**: Pass custom target names for different movie scenes or corporate setups (e.g., `HRS_GROUP_SECURE_VAULT`).
+- **True Tmux Panes**: Splits your terminal into dynamic multi-pane grids running real diagnostic and visual tools concurrently.
+- **Authentic Widgets**: Integrates `cmatrix`, `htop`, `atop`, `hexdump`, `apg`, `pv`, `tree`, and kernel logs.
+- **Customizable Splits & Delay**: Control the number of active widget panes and refresh intervals.
 
 ---
 
 ## Installation & Quick Start
 
-1. Clone the repository:
+1. Ensure dependencies are installed (Ubuntu/Debian/Kali):
    ```bash
-   git clone https://github.com/z7-codes/cinehack.git
-   cd cinehack
+   sudo apt install tmux cmatrix apg pv atop htop tree
    ```
 
-2. Run the cinematic terminal with your target and theme:
+2. Run CineHack Hollywood mode:
    ```bash
-   python3 cinehack.py "HRS_GROUP_SECURE_VAULT" matrix
+   ./bin/cinehack 6 20
    ```
-   *(Themes available: `matrix`, `amber`, `red`)*
+   *(Arguments: `[number_of_panes] [rearrange_delay_seconds]`)*
 
 ---
 
 ## License
 
-MIT License. Created for authorized cinematic and demonstration purposes.
+Apache-2.0. Built for authorized cinematic, theatrical, and demonstration purposes.

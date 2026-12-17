@@ -1,0 +1,45 @@
+#!/usr/bin/env bash
+# CineHack - Hollywood Technobabble Terminal Orchestrator
+# Modeled after dustinkirkland/hollywood using tmux and real Linux terminal widgets.
+
+SESSION="cinehack_$$"
+MAX_SPLITS="${1:-6}"
+DELAY="${2:-20}"
+
+# Check for tmux
+if ! command -v tmux &> /dev/null; then
+    echo "[!] Error: tmux is required for CineHack Hollywood mode."
+    echo "[!] Install with: sudo apt install tmux"
+    exit 1
+fi
+
+# List of available widgets
+WIDGETS=(
+    "cmatrix -b -u 2"
+    "htop"
+    "atop"
+    "watch -n 0.5 'hexdump -C /dev/urandom | head -n 30'"
+    "watch -n 1 'apg -M NCL -n 15'"
+    "watch -n 0.1 'pv -L 500000 /dev/urandom > /dev/null'"
+    "tree /usr/share"
+    "journalctl -n 50 -f"
+    "dmesg -w"
+    "ping 8.8.8.8"
+)
+
+# Start tmux session
+tmux new-session -d -s "$SESSION" "${WIDGETS[$((RANDOM % ${#WIDGETS[@]}))]}"
+
+# Split panes up to MAX_SPLITS
+for ((i=1; i<MAX_SPLITS; i++)); do
+    widget="${WIDGETS[$((RANDOM % ${#WIDGETS[@]}))]}"
+    if (( i % 2 == 0 )); then
+        tmux split-window -h -t "$SESSION" "$widget"
+    else
+        tmux split-window -v -t "$SESSION" "$widget"
+    fi
+    tmux select-layout -t "$SESSION" tiled &>/dev/null
+done
+
+# Attach to session
+tmux -u attach-session -t "$SESSION"
